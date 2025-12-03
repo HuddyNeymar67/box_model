@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 40px;
+    line-height: 3.2;
+    background-color: cornsilk;
+}
+
+.content-box {
+    background:darkred;
+}
+
+.padding-box {
+    background: darkturquoise;
+    padding: 40px;
+}
+
+.border-box {
+    background: darkgoldenrod;
+    border: 8px solid black;
+}
+
+.margin-box {
+    background: lightpink;
+    border: 4px solid darkmagenta;
+    margin: 60px;
+}
+
+.full-box {
+    background: darkolivegreen;
+    padding: 40px;
+    border: 10px dashed lightgreen;
+    margin: 80px;
+}
+
+.content-box,
+.padding-box,
+.border-box,
+.margin-box,
+.full-box {
+    width: 500px;
+    min-height: 120px;
+    margin-bottom: 60px;
+}
